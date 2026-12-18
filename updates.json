@@ -3,9 +3,9 @@
     "jp-ttv-ad-block@jp-aben.github.io": {
       "updates": [
         {
-          "version": "1.0.0",
-          "update_link": "https://github.com/JP-Aben/jp-ttv-ad-block-updates/releases/download/v1.0.0/jp-ttv-ad-block-1.0.0.xpi",
-          "update_hash": "sha256:0c5fe616b66ab4f7909a5621a58f3f338c8afd65ed9cb728a1c85815e1f205b9",
+          "version": "1.0.1",
+          "update_link": "https://github.com/JP-Aben/jp-ttv-ad-block-updates/releases/download/v1.0.1/jp-ttv-ad-block-1.0.1.xpi",
+          "update_hash": "sha256:415a65d323497870631406d1b119854d5890fb6689983025f9282ce6afd329bd",
           "applications": {
             "gecko": {
               "strict_min_version": "142.0"
